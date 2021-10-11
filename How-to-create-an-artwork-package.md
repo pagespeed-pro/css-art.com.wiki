@@ -1,5 +1,3 @@
-## How to create an art work package
-
 The artworks on css-art.com use a directory based package format with a `package.json` file. The CSS and HTML are separated into individual files and it is possible to add links to your website, social media, avatar, original source URL, codepen etc.
 
 An example artwork package can be found on the following URL
