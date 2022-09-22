@@ -1,4 +1,4 @@
-CSS-ART.COM uses a simple `package.json` package format that is easy to manage and maintain.
+**CSS-ART.COM** uses a simple `package.json` package format that is easy to manage and maintain.
 
 The CSS and HTML are separated into individual files and it is possible to add links to your website, social media, avatar, original source URL, codepen etc.
 
