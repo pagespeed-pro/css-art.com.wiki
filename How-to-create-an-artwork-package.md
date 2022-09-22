@@ -40,7 +40,13 @@ https://github.com/style-tools/css-art.com/tree/master/artwork/aku-aku-css-art
 
 It is possible to update a package publication via a GitHub pull request so that the publication remains in your control.
 
-### Why publish a CSS artwork?
+### Publish a new artwork via a pull request
+
+A new artwork can be added via a pull request. The following official GitHub documentation provides instructions:
+
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
+
+## Why publish a CSS artwork?
 
 **CSS-ART.COM** is visited by tens of thousands of art viewers per week from almost all countries in the world. Publishing an artwork can provide free access to many potential customers or people for whom art might be personally meaningful and applicable.
 
