@@ -61,3 +61,11 @@ https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/propos
 Artwork: https://css-art.com/snowman-css-project/
 
 Information about the bug discovery was posted on the forum: https://github.com/style-tools/css-art.com/issues/1
+
+# About the author
+
+A fan of pure CSS design and once a regular follower of css-beauty.com (down since 2006).
+
+![cssbeauty-250x150](https://user-images.githubusercontent.com/8843669/191821763-4485865b-008b-421b-b9d8-4956769e472f.jpg)
+
+![cssbeauty](https://user-images.githubusercontent.com/8843669/191821743-299fdf0c-a3b3-4183-854e-9652eca0cc08.jpg)
