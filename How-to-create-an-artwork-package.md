@@ -62,7 +62,7 @@ Artwork: https://css-art.com/snowman-css-project/
 
 Information about the bug discovery was posted on the forum: https://github.com/style-tools/css-art.com/issues/1
 
-# About the author
+## About the author
 
 A fan of pure CSS design and once a regular follower of css-beauty.com (down since 2006).
 
