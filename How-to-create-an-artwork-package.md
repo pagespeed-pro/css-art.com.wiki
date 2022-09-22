@@ -1,4 +1,6 @@
-The artworks on css-art.com use a directory based package format with a `package.json` file. The CSS and HTML are separated into individual files and it is possible to add links to your website, social media, avatar, original source URL, codepen etc.
+CSS-ART.COM uses a simple `package.json` package format that is easy to manage and maintain.
+
+The CSS and HTML are separated into individual files and it is possible to add links to your website, social media, avatar, original source URL, codepen etc.
 
 An example artwork package can be found on the following URL
 
