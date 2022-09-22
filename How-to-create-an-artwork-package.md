@@ -53,3 +53,11 @@ https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/propos
 ![Screenshot_2021-09-30 Analytics](https://user-images.githubusercontent.com/8843669/135505499-545d83ca-6cd9-4263-848f-d86364f7d526.png) ![Screenshot_2021-09-30 Analytics(1)](https://user-images.githubusercontent.com/8843669/135505484-09258be0-4e03-44f4-98b7-59c7844ccd4c.png) 
 
 ![Screenshot_2021-09-30 css art - Google Search](https://user-images.githubusercontent.com/8843669/135506708-deee3788-865a-4064-90c4-145d244768a0.png)
+
+## About
+
+**CSS-ART.COM** was originally setup as an open source crowd sourced test environment for [$async](https://github.com/style-tools/async/), a high performance async script and CSS loader. Artworks often use the most advanced CSS and as a result, **CSS-ART.COM** helped to discover a CSS parser bug in Google Chrome: https://bugs.chromium.org/p/chromium/issues/detail?id=917522
+
+Artwork: https://css-art.com/snowman-css-project/
+
+Information about the bug discovery was posted on the forum: https://github.com/style-tools/css-art.com/issues/1
