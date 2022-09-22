@@ -1,4 +1,4 @@
-**CSS-ART.COM** uses a simple `package.json` package format that is easy to manage and maintain.
+**CSS-ART.COM** uses a simple `package.json` package format that is easy to setup and maintain.
 
 The CSS and HTML are separated into individual files and it is possible to add links to your website, social media, avatar, original source URL, codepen etc.
 
@@ -38,17 +38,11 @@ https://github.com/style-tools/css-art.com/tree/master/artwork/aku-aku-css-art
 }
 ```
 
-It may be most easy to copy an artwork directory locally and edit the files.
+It is possible to update a package publication via a GitHub pull request so that the publication remains in your control.
 
-```bash
-git clone https://github.com/style-tools/css-art.com.git
-```
+### Why publish a CSS artwork?
 
-The artworks are located in the directory `/artwork/`.
-
-**About CSS-ART.COM:**
-
-The website is visited by thousands of people per week with 80% entering the website with a search related to CSS art. In the past year the website was visited from 177 countries.
+**CSS-ART.COM** is visited by tens of thousands of art viewers per week from almost all countries in the world. Publishing an artwork can provide free access to many potential customers or people for whom art might be personally meaningful and applicable.
 
 ![Screenshot_2021-09-30 Analytics](https://user-images.githubusercontent.com/8843669/135505499-545d83ca-6cd9-4263-848f-d86364f7d526.png) ![Screenshot_2021-09-30 Analytics(1)](https://user-images.githubusercontent.com/8843669/135505484-09258be0-4e03-44f4-98b7-59c7844ccd4c.png) 
 
