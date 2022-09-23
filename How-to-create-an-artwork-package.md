@@ -64,7 +64,7 @@ Information about the bug discovery was posted on the forum: https://github.com/
 
 ## About the author
 
-A fan of pure CSS design and once a regular follower of css-beauty.com (down since 2006).
+A fan of pure CSS design and once a regular follower of cssbeauty.com (down since 2006).
 
 ![cssbeauty-250x150](https://user-images.githubusercontent.com/8843669/191821763-4485865b-008b-421b-b9d8-4956769e472f.jpg)
 
